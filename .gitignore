@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+dist
+.next
+coverage
+.env
+.env.example
+.env.*
+!.env.example
+prisma/dev.db
+generated

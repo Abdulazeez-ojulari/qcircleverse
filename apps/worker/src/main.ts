@@ -1,0 +1,1 @@
+console.log("qcircleverse worker started");
